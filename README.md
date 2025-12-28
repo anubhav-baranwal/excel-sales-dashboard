@@ -32,6 +32,8 @@ The dashboard helps analyze sales performance, profit, and customer segments acr
 ## 📂 Files in this Repository
 - Superstore_Sales_Dashboard.xlsx
 - dashboard_preview.png
+- 
+Linkdin Profile Link - www.linkedin.com/in/anubhav-baranwal
 
 ## 👤 Author
 Anubhav Baranwal  
